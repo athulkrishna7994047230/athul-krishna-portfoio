@@ -12,7 +12,7 @@ export const portfolioData = {
   },
   about: {
     summary:
-      "B.Tech Electrical and Electronics Engineering student at Government Engineering College (GEC) Thrissur with a prior Diploma in EEE (CGPA: 8.88). Focused on embedded systems, IoT hardware, robotics, and custom PCB design using EasyEDA and KiCad. My hands-on experience spans robot assembly and testing at Genrobotics, high-voltage substation operations at a 110 kV KSEB substation, and applied engineering at IIT Palakkad. On campus, I serve as Technical Co-Lead at IEDC GEC Thrissur, Tech Lead at µLearn, and Technical Sub Head of the EEE Association, regularly leading robotics and PCB design workshops.",
+      "B.Tech Electrical and Electronics Engineering student at Government Engineering College (GEC) Thrissur with a prior Diploma in EEE (CGPA: 8.88). Focused on embedded systems, IoT hardware, robotics, and custom PCB design using EasyEDA and KiCad. My hands-on experience spans robot assembly and testing at Genrobotics, high-voltage substation operations at a 110 kV KSEB substation. On campus, I serve as Technical Co-Lead at IEDC GEC Thrissur, Tech Lead at µLearn, and Technical Sub Head of the EEE Association, regularly leading robotics and PCB design workshops.",
     highlights: [
       { label: "Current Degree", value: "B.Tech EEE (2025–2028)" },
       { label: "Prior Diploma", value: "EEE · 8.88 CGPA" },
@@ -152,20 +152,6 @@ export const portfolioData = {
       board: "State Board of Technical Education, Kerala",
       period: "2023 – 2025",
       score: "CGPA: 8.88",
-    },
-    {
-      degree: "Plus Two (Higher Secondary)",
-      institution: "KKMHSS Vandithavalam",
-      board: "Board of Higher Secondary Examination, Kerala",
-      period: "2023",
-      score: "88%",
-    },
-    {
-      degree: "THSLC",
-      institution: "GTHS Chittur",
-      board: "State Board of Technical Education, Kerala",
-      period: "2021",
-      score: "99%",
     },
   ],
 };
